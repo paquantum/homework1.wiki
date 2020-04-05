@@ -1,5 +1,4 @@
-Spring Framework를 이용하여 e-commerce 홈페이지를 구현.
-javascript, HTML, CSS, MySQL 등을 사용함.
+Spring Framework를 이용하여 e-commerce 홈페이지를 구현. javascript, HTML, CSS, MySQL 등을 사용함.
 
 1. 회원가입 페이지
 ![회원가입페이지1](https://user-images.githubusercontent.com/22573366/78472677-c3ea1b80-7775-11ea-8c22-4ba42cd19afa.png)
